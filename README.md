@@ -23,7 +23,7 @@ A full-stack web application for uploading, viewing, and deleting images. Built 
 2. Install dependencies:
 
 ```bash
-    pip install -r requirements.txt
+    pip install -r requirement.txt
 ```
 
 3. Run the Flask server:
